@@ -37,7 +37,7 @@ Built using the MERN stack, React Flow, Tailwind CSS, and Groq AI, LifeOS AI exp
 | MongoDB      | Database                                       |
 | Tailwind CSS | UI styling                                     |
 | React Flow   | Interactive visual canvas and node connections |
-| Groq AI      | AI-powered capabilities                        |
+| OpenAI      | AI-powered capabilities                        |
 | JavaScript   | Application development                        |
 
 ---
